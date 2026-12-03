@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T12:54:46.153Z",
+  "updatedAt": "2026-12-03T15:39:02.962Z",
   "source": "BCCR WebService + BCCR APIM + BCCR comunicaciones",
   "usd": {
     "buy": null,
@@ -16,6 +16,11 @@
   },
   "history": [],
   "news": [
+    {
+      "title": "Código global para el mercado cambiario (FXGlobalCode)",
+      "url": "https://www.bccr.fi.cr/cr/es/regimen-cambiario/convenios-con-organismos-internacionales/codigo-global-mercado-cambiario-fx-global-code.html",
+      "date": null
+    },
     {
       "title": "Tipo de cambio",
       "url": "https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/6?Cuadro=1",
